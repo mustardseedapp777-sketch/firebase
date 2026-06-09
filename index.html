@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#091a2a" />
+  <title>A Prayer for All Our Children</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Prayer film home">
+        <span class="brand-mark">✦</span>
+        <span><strong>All Our Children</strong><small>A prayer film</small></span>
+      </a>
+      <p class="dedication">For every child, everywhere.</p>
+    </header>
+
+    <section class="film-card" aria-label="Animated prayer video player">
+      <canvas id="film" width="1280" height="720" aria-label="Animated illustrations and prayer text featuring children from around the world"></canvas>
+      <div class="film-shade"></div>
+      <button class="center-play" id="centerPlay" aria-label="Play prayer film">
+        <span>▶</span><strong>Begin prayer</strong><small>3 min reflection</small>
+      </button>
+      <div class="film-badge"><span></span> PRAYER FILM</div>
+      <div class="scene-count" id="sceneCount">01 / 13</div>
+      <div class="progress-wrap"><div class="progress" id="progress"></div></div>
+    </section>
+
+    <section class="controls" aria-label="Video controls">
+      <div class="control-group">
+        <button class="icon-button" id="playBtn" aria-label="Play or pause"><span id="playIcon">▶</span></button>
+        <button class="icon-button" id="restartBtn" aria-label="Restart">↺</button>
+        <button class="icon-button" id="soundBtn" aria-label="Turn ambient sound on"><span id="soundIcon">♪</span></button>
+        <div class="time" id="timeLabel">0:00 / 3:15</div>
+      </div>
+      <div class="control-group">
+        <button class="text-button" id="transcriptBtn">Read prayer</button>
+        <button class="export-button" id="exportBtn"><span>↓</span> Save as video</button>
+      </div>
+    </section>
+
+    <section class="intro">
+      <p class="eyebrow">A blessing across generations</p>
+      <h1>One prayer.<br><em>Every child.</em></h1>
+      <p class="intro-copy">A quiet, hope-filled film praying Scripture over children of every race, culture, ability, and corner of the world.</p>
+      <div class="values">
+        <span><b>13</b> scenes</span><span><b>21</b> Scriptures</span><span><b>1</b> shared hope</span>
+      </div>
+    </section>
+
+    <dialog id="transcriptDialog">
+      <button class="close-dialog" id="closeDialog" aria-label="Close transcript">×</button>
+      <p class="eyebrow">Full transcript</p>
+      <h2>A Prayer for All Our Children</h2>
+      <div id="transcriptContent"></div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
